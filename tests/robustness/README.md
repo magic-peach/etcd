@@ -270,7 +270,7 @@ This is consistent with the root cause of [#14370] as it was an issue with the p
 
 Let's reproduce and analyse robustness test report for issue [#15271].
 To reproduce the issue by yourself run `make test-robustness-issue15271`.
-After a couple of tries robustness tests should fail with a logs `Broke watch guarantee` and save report locally.
+After a couple of tries robustness tests should fail with logs `Broke watch guarantee` and save report locally.
 
 Example:
 

@@ -256,7 +256,7 @@ There isn't any production code change since v3.6.0-rc.5.
 ### etcd server
 
 - [Auto sync members in v3store for the issues which have already been affected by #19557](https://github.com/etcd-io/etcd/pull/19636).
-- [Move `client/internal/v2` into `server/internel/clientv2`](https://github.com/etcd-io/etcd/pull/19673).
+- [Move `client/internal/v2` into `server/internal/clientv2`](https://github.com/etcd-io/etcd/pull/19673).
 - [Replace ExperimentalMaxLearners with a Feature Gate](https://github.com/etcd-io/etcd/pull/19560).
 
 ### etcd grpc-proxy

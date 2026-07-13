@@ -229,7 +229,7 @@ Please note that this release marks the end of support (EOL) for v3.4. No furthe
 ### etcd server
 - [Disable following HTTP redirects in peer communication](https://github.com/etcd-io/etcd/pull/17112)
 - [Add livez/readyz HTTP endpoints](https://github.com/etcd-io/etcd/pull/17128)
-- Fix [Check if be is nil to avoid panic when be is overriden with nil](https://github.com/etcd-io/etcd/pull/17154)
+- Fix [Check if be is nil to avoid panic when be is overridden with nil](https://github.com/etcd-io/etcd/pull/17154)
 - Fix [Add missing experimental-enable-lease-checkpoint-persist flag in etcd help](https://github.com/etcd-io/etcd/pull/17189)
 - Fix [Don't flock snapshot files](https://github.com/etcd-io/etcd/pull/17208)
 

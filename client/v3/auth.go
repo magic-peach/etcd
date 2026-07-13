@@ -84,7 +84,7 @@ type Auth interface {
 	// UserGrantRole grants a role to a user.
 	UserGrantRole(ctx context.Context, user string, role string) (*AuthUserGrantRoleResponse, error)
 
-	// UserGet gets a detailed information of a user.
+	// UserGet gets detailed information of a user.
 	UserGet(ctx context.Context, name string) (*AuthUserGetResponse, error)
 
 	// UserList gets a list of all users.
@@ -99,7 +99,7 @@ type Auth interface {
 	// RoleGrantPermission grants a permission to a role.
 	RoleGrantPermission(ctx context.Context, name string, key, rangeEnd string, permType PermissionType) (*AuthRoleGrantPermissionResponse, error)
 
-	// RoleGet gets a detailed information of a role.
+	// RoleGet gets detailed information of a role.
 	RoleGet(ctx context.Context, role string) (*AuthRoleGetResponse, error)
 
 	// RoleList gets a list of all roles.

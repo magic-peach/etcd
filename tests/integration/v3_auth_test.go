@@ -222,7 +222,7 @@ func TestV3AuthWithLeaseRevoke(t *testing.T) {
 	defer userc.Close()
 	_, err = userc.Revoke(t.Context(), leaseID)
 	if err == nil {
-		t.Fatal("revoking from user1 should be failed with permission denied")
+		t.Fatal("revoking from user1 should fail with permission denied")
 	}
 }
 
@@ -358,7 +358,7 @@ func TestV3AuthWithLeaseAttach(t *testing.T) {
 
 	_, err = user2c.Revoke(t.Context(), leaseID)
 	if err == nil {
-		t.Fatal("revoking from user2 should be failed with permission denied")
+		t.Fatal("revoking from user2 should fail with permission denied")
 	}
 }
 

@@ -1071,7 +1071,7 @@ func (m *Member) Launch() error {
 			// TLS assets. However, a cert whose SAN field does not include domain names
 			// but only IP addresses, has empty (*tls.ClientHelloInfo).ServerName, thus
 			// it was never able to trigger TLS reload on initial handshake; first
-			// ceritifcate object was being used, never being updated.
+			// certificate object was being used, never being updated.
 			//
 			// Now, (*tls.Config).Certificates is created empty on initial TLS client
 			// handshake, in order to trigger (*tls.Config).GetCertificate and populate
